@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hamsa S | Full Stack Developer</title>
+    <meta name="description"
+        content="Personal Portfolio of Hamsa S, a Computer Science and Engineering student. Explore my projects, education, and skills.">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Hamsa S | Full Stack Developer">
+    <meta property="og:description" content="Explore my projects, education, and technical skills.">
+    <meta property="og:image"
+        content="portfolio_assets/MyDarling.jpeg">
+
+    <link rel="icon" href="portfolio_assets/Full_Stack_Developer_Favicon.jpg" type="image/jpeg">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" type='text/css' href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+
+    <script defer src="https://cdn.vercel-insights.com/v1/script.js"></script>
+    <script type="module" src="./speed-insights.js"></script>
+</head>
+
+<body>
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scrollProgressBar"></div>
+
+    <!-- ── Floating Navbar ── -->
+    <nav class="site-nav" id="siteNav">
+        <div class="nav-pill">
+            <span class="nav-indicator" id="navIndicator"></span>
+            <a href="#home" class="nav-link active" data-section="home">
+                <i class="fa-solid fa-house nav-icon"></i>
+                <span class="nav-label">Home</span>
+            </a>
+            <a href="#about" class="nav-link" data-section="about">
+                <i class="fa-solid fa-user nav-icon"></i>
+                <span class="nav-label">About</span>
+            </a>
+            <a href="#experience" class="nav-link" data-section="experience">
+                <i class="fa-solid fa-briefcase nav-icon"></i>
+                <span class="nav-label">Experience</span>
+            </a>
+            <a href="#projects" class="nav-link" data-section="projects">
+                <i class="fa-solid fa-code nav-icon"></i>
+                <span class="nav-label">Projects</span>
+            </a>
+            <a href="#skills" class="nav-link" data-section="skills">
+                <i class="fa-solid fa-layer-group nav-icon"></i>
+                <span class="nav-label">Skills</span>
+            </a>
+            <a href="#certifications" class="nav-link" data-section="certifications">
+                <i class="fa-solid fa-award nav-icon"></i>
+                <span class="nav-label">Certs</span>
+            </a>
+            <a href="#profiles" class="nav-link" data-section="profiles">
+                <i class="fa-solid fa-globe nav-icon"></i>
+                <span class="nav-label">Profiles</span>
+            </a>
+            <a href="#contact" class="nav-link" data-section="contact">
+                <i class="fa-solid fa-envelope nav-icon"></i>
+                <span class="nav-label">Contact</span>
+            </a>
+        </div>
+    </nav>
+
+    <!-- ── Preloader: Boot Sequence ── -->
+    <div class="preloader" id="preloader">
+        <div class="preloader-particles" id="preloaderParticles"></div>
+
+        <!-- Branding -->
+        <div class="preloader-brand">
+            <div class="preloader-brand-main">
+                <span class="preloader-brand-name">Hamsa</span><span class="preloader-brand-accent">S</span>
+            </div>
+            <div class="preloader-brand-subtitle">
+                <span class="subtitle-line"></span>
+                <span>Personal Portfolio</span>
+                <span class="subtitle-line"></span>
+            </div>
+        </div>
+
+        <!-- Sleek Loading Bar -->
+        <div class="preloader-sleek-track">
+            <div class="preloader-sleek-fill" id="preloaderSleekFill"></div>
+        </div>
+
+        <!-- Cycling Tagline -->
+        <div class="preloader-tagline">
+            <span class="tagline-word" style="--w:0">Ideate.</span>
+            <span class="tagline-word" style="--w:1">Design.</span>
+            <span class="tagline-word" style="--w:2">Develop.</span>
+            <span class="tagline-word" style="--w:3">Innovate.</span>
+        </div>
+    </div>
+
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+
+    <div class="background-container">
+        <canvas id="bg-canvas"></canvas>
+
+    </div>
+
+    <main class="hero" id="home">
+
+        <div class="floating-icon icon-top-left">
+            <i class="fa-solid fa-code"></i>
+        </div>
+        <div class="floating-icon icon-top-right">
+            <i class="fa-solid fa-brain"></i>
+        </div>
+        <div class="floating-icon icon-bottom-left">
+            <i class="fa-solid fa-trophy"></i>
+        </div>
+        <div class="floating-icon icon-bottom-right">
+            <i class="fa-regular fa-lightbulb"></i>
+        </div>
+
+        <div class="content-wrapper">
+            <h2 class="sub-title">Woah! You Landed on the Portfolio Website of The</h2>
+            <br>
+            <br>
+            <h1 class="main-title">
+                <span class="purple-text" id="typing-text"></span>
+            </h1>
+            <br>
+            <br>
+            <h5 class="year">HAMSA S | Computer Science Student</h5>
+            <br>
+            <div class="hero-buttons">
+                <a href="https://www.linkedin.com/in/hamsa-s2006" target="_blank" class="btn-resume">Let's Connect</a>
+                <a href="javascript:void(0)" id="openResumeBtn" class="btn-resume">View Resume</a>
+            </div>
+        </div>
+    </main>
+
+    <section class="about-section" id="about">
+        <div class="glass-card scroll-reveal">
+            <h2>About Me - <span class="purple-text">Behind The Code!</span></h2>
+            <p>
+                I am a dedicated Computer Science and Engineering student currently pursuing my B.E. at BMS College of Engineering, having previously earned a Diploma in Computer Science and Engineering from Government Polytechnic Tumakuru. I have built a strong foundation in core computer science areas, including database systems, software engineering, and networking.
+                <br><br>I am an active participant in technical workshops, coding events, and hackathons. Committed to personal and community development, I contribute to social impact, leadership, and community service initiatives as an active member of both the Rotaract Club and NSS / NCMC.
+            </p>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="experience">
+        <h2 class="section-title">Education - <span class="purple-text">Academic Journey!</span></h2>
+        <br>
+        <div class="timeline">
+            <div class="timeline-line">
+                <div class="timeline-progress"></div>
+            </div>
+
+            <div class="timeline-item left">
+                <div class="timeline-number">01</div>
+                <div class="timeline-content">
+                    <div class="project-tag">BMS College of Engineering</div>
+                    <div class="company-logo" style="display: flex; align-items: center; justify-content: center; font-size: 28px; color: #a855f7; background-color: rgba(255, 255, 255, 0.05); border-color: rgba(168, 85, 247, 0.3);"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>B.E in Computer Science and Engineering</h3>
+                    <p style="text-align: left; padding: 10px 0; margin: 0;">
+                        • <strong>CGPA:</strong> 9.00<br><br>
+                        • <strong>Location:</strong> Bengaluru, Karnataka<br><br>
+                        • <strong>Coursework:</strong> DSA (Python, C), CN, OS, FWD, Photoshop, MM, Java, PMS, DBMS, Software Engineering
+                    </p>
+                </div>
+                <div class="timeline-date">2025 – 2028</div>
+                <div class="timeline-dot"></div>
+            </div>
+
+            <div class="timeline-item right">
+                <div class="timeline-number">02</div>
+                <div class="timeline-content">
+                    <div class="project-tag">Government Polytechnic Tumakuru</div>
+                    <div class="company-logo" style="display: flex; align-items: center; justify-content: center; font-size: 28px; color: #a855f7; background-color: rgba(255, 255, 255, 0.05); border-color: rgba(168, 85, 247, 0.3);"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <h3>Diploma in Computer Science and Engineering</h3>
+                    <p style="text-align: left; padding: 10px 0; margin: 0;">
+                        • <strong>CGPA:</strong> 9.86<br><br>
+                        • <strong>Location:</strong> Tumakuru, Karnataka
+                    </p>
+                </div>
+                <div class="timeline-date">2022 – 2025</div>
+                <div class="timeline-dot"></div>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <section class="projects-section" id="projects">
+        <h2 class="section-title">Projects Showcase - <span class="purple-text">What I've Built!</span></h2>
+        <br>
+        <div class="experience-grid">
+
+            <div class="experience-card">
+                <div class="experience-date">2023</div>
+                <div class="project-tag" style="display: inline-block; width: max-content;">Deep Learning</div>
+                <h3>CNN Face Recognition</h3>
+                <p>
+                    Developed a facial recognition system leveraging Convolutional Neural Networks (CNN) for model training and face identification, using Python, OpenCV, and deep learning libraries.
+                </p>
+                <div class="project-links-wrapper">
+                    <a href="https://github.com/hamsa555/CNN-face-recognition" target="_blank" class="project-btn primary-btn"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-date">2024</div>
+                <div class="project-tag" style="display: inline-block; width: max-content;">Computer Vision</div>
+                <h3>Suspicious Activity Detection System</h3>
+                <p>
+                    Built a real-time surveillance system powered by YOLO object detection to detect suspicious activities through camera feeds and flag security concerns.
+                </p>
+                <div class="project-links-wrapper">
+                    <a href="javascript:void(0)" class="project-btn primary-btn inactive-btn"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-date">2025</div>
+                <div class="project-tag" style="display: inline-block; width: max-content;">Embedded Systems</div>
+                <h3>Multi-Account Smart Card System</h3>
+                <p>
+                    Developed an RFID-based system supporting multiple user accounts within a single smart card, enabling secure account management and reducing physical card clutter.
+                </p>
+                <div class="project-links-wrapper">
+                    <a href="javascript:void(0)" class="project-btn primary-btn inactive-btn"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-date">2025</div>
+                <div class="project-tag" style="display: inline-block; width: max-content;">Full-Stack Web</div>
+                <h3>CodeHub – Online Learning Platform</h3>
+                <p>
+                    Developed a full-stack online learning platform using React and Firebase. Integrated AI features to assist in learning programming concepts and flowchart-based logic visualization.
+                </p>
+                <div class="project-links-wrapper">
+                    <a href="javascript:void(0)" class="project-btn primary-btn inactive-btn"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+            <div class="experience-card">
+                <div class="experience-date">2026</div>
+                <div class="project-tag" style="display: inline-block; width: max-content;">Mobile App</div>
+                <h3>EcoTrack Mobile Application</h3>
+                <p>
+                    Developed a cross-platform mobile application using React Native to track CO2 emissions. Designed an eco-points reward system to incentivize sustainable, green actions.
+                </p>
+                <div class="project-links-wrapper">
+                    <a href="javascript:void(0)" class="project-btn primary-btn inactive-btn"><i
+                            class="fa-brands fa-github"></i> GitHub</a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <section class="skills-section" id="skills">
+        <h2 class="section-title">Technical Skills - <span class="purple-text">Core Expertise!</span></h2>
+
+        <div class="skill-filters" id="skillFilters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="languages">Languages</button>
+            <button class="filter-btn" data-filter="frontend">Frontend</button>
+            <button class="filter-btn" data-filter="backend">Backend</button>
+            <button class="filter-btn" data-filter="databases">Databases</button>
+            <button class="filter-btn" data-filter="tools">Tools</button>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+
+            <div class="skill-card" data-category="languages">
+                <i class="fa-brands fa-python" style="color: #3776AB;"></i>
+                <span>Python</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-java-plain colored"></i>
+                <span>Java</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-c-plain colored"></i>
+                <span>C</span>
+            </div>
+            <div class="skill-card" data-category="languages">
+                <i class="devicon-javascript-plain colored"></i>
+                <span>JavaScript</span>
+            </div>
+            <div class="skill-card" data-category="databases">
+                <i class="fa-solid fa-database" style="color: #00758F;"></i>
+                <span>SQL</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-react-original colored"></i>
+                <span>React</span>
+            </div>
+            <div class="skill-card" data-category="frontend">
+                <i class="devicon-react-original colored"></i>
+                <span>React Native</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-brain" style="color: #FF6F61;"></i>
+                <span>Machine Learning</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-network-wired" style="color: #61DAFB;"></i>
+                <span>Deep Learning</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-eye" style="color: #4CAF50;"></i>
+                <span>Computer Vision</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="devicon-opencv-plain colored"></i>
+                <span>OpenCV</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-bullseye" style="color: #FF5722;"></i>
+                <span>YOLO</span>
+            </div>
+            <div class="skill-card" data-category="backend">
+                <i class="fa-solid fa-diagram-project" style="color: #FFEB3B;"></i>
+                <span>CNN</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-github-original"></i>
+                <span>GitHub</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-vscode-plain colored"></i>
+                <span>VS Code</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-android-plain colored"></i>
+                <span>Android Studio</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-firebase-plain colored"></i>
+                <span>Firebase</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-jenkins-line colored"></i>
+                <span>Jenkins</span>
+            </div>
+            <div class="skill-card" data-category="tools">
+                <i class="devicon-postman-plain colored"></i>
+                <span>Postman</span>
+            </div>
+
+        </div>
+    </section>
+
+    <section class="certifications-section" id="certifications">
+        <h2 class="section-title">Certifications - <span class="purple-text">Learning Milestones!</span></h2>
+
+        <div class="cert-grid">
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="portfolio_assets/volunteering-certificate.jpg" alt="Volunteering Certificate">
+                    <div class="cert-overlay">
+                        <a href="javascript:void(0)" class="cert-overlay-link" style="pointer-events: none; opacity: 0.6;">
+                            <span>Credential Verified</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Volunteering Certificate</h3>
+                    <p>Certificate of Appreciation for volunteering in the Ploggathon organized at BMS College of Engineering.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="portfolio_assets/rotaract-profile-pro-certificate.jpg" alt="Rotaract Profile Pro Certificate">
+                    <div class="cert-overlay">
+                        <a href="javascript:void(0)" class="cert-overlay-link" style="pointer-events: none; opacity: 0.6;">
+                            <span>Credential Verified</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Rotaract Profile Pro Certificate</h3>
+                    <p>Certificate of Participation for attending the Profile Pro session organized by the Rotaract Club of BMSCE.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="portfolio_assets/pitch-night-certificate.jpg" alt="Pitch Night Certificate">
+                    <div class="cert-overlay">
+                        <a href="javascript:void(0)" class="cert-overlay-link" style="pointer-events: none; opacity: 0.6;">
+                            <span>Credential Verified</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>Pitch Night Certificate</h3>
+                    <p>Certificate of Participation for presenting and participating in the Pitch Night event.</p>
+                </div>
+            </div>
+
+            <div class="cert-item">
+                <div class="cert-img-wrapper">
+                    <img src="portfolio_assets/bmsce-open-day-certificate.jpg" alt="BMSCE Open Day Participation Certificate">
+                    <div class="cert-overlay">
+                        <a href="javascript:void(0)" class="cert-overlay-link" style="pointer-events: none; opacity: 0.6;">
+                            <span>Credential Verified</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="cert-info">
+                    <h3>BMSCE Open Day Participation Certificate</h3>
+                    <p>Certificate of Participation for actively participating in the Open Day event at BMS College of Engineering.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <br>
+
+    <section class="profiles-section" id="profiles">
+        <h2 class="section-title">Web Presence - <span class="purple-text">Dev Network!</span></h2>
+        <div class="profile-header">
+            <div class="profile-img-main">
+                <img src="portfolio_assets/MyDarling.jpeg" alt="Hamsa S">
+            </div>
+            <div class="profile-text">
+                <p class="purple-text">@hamsa555</p>
+            </div>
+        </div>
+
+        <div class="profiles-grid">
+
+            <a href="https://www.linkedin.com/in/hamsa-s2006" target="_blank" class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-brands fa-linkedin" style="color: #0077b5;"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>LinkedIn</h3>
+                    <p>Connect</p>
+                </div>
+            </a>
+
+            <a href="https://github.com/hamsa555" target="_blank" class="profile-card">
+                <div class="profile-icon">
+                    <i class="fa-brands fa-github" style="color: #fff;"></i>
+                </div>
+                <div class="profile-info">
+                    <h3>GitHub</h3>
+                    <p>Commit</p>
+                </div>
+            </a>
+        </div>
+        <br>
+        <p class="profile-note">You can explore further by clicking on any of the profile cards above!</p>
+    </section>
+
+    <br>
+
+    <section class="contact-section" id="contact">
+        <div class="contact-container">
+            <h2 class="section-title">Get In Touch - <span class="purple-text">Ask Me Anything!</span></h2>
+            <h4 class="contact-note">Ready to collaborate or have a project in mind?<br> I'm always open to new
+                opportunities and interesting conversations.</h4>
+            <div class="contact-card">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" " autocomplete="off">
+                        <label for="name">Name</label>
+                        <i class="fa-solid fa-user input-icon"></i>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" " autocomplete="off">
+                        <label for="email">Email</label>
+                        <i class="fa-solid fa-envelope input-icon"></i>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="message">Message</label>
+                        <i class="fa-solid fa-comment input-icon"></i>
+                    </div>
+                    <button type="submit" class="btn-resume btn-submit">
+                        <span>Send Message</span>
+                        <i class="fa-solid fa-paper-plane"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <br>
+
+    <footer class="footer">
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2 class="footer-logo">Hamsa<span class="purple-text">S</span></h2>
+                <p class="footer-tagline">Innovation at the Intersection of Code and Design!</p>
+            </div>
+
+            <ul class="footer-nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#certifications">Certifications</a></li>
+                <li><a href="#profiles">Profiles</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="footer-socials">
+                <a href="https://www.linkedin.com/in/hamsa-s2006" target="_blank" class="social-link linkedin"><i
+                        class="fa-brands fa-linkedin"></i></a>
+                <a href="https://github.com/hamsa555" target="_blank" class="social-link github"><i
+                        class="fa-brands fa-github"></i></a>
+                <a href="mailto:hamsas2006@gmail.com" target="_blank" class="social-link email"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Hamsa S. All rights reserved.</p>
+            <button id="backToTop" class="back-to-top" aria-label="Back to Top">
+                <i class="fa-solid fa-arrow-up"></i>
+            </button>
+        </div>
+    </footer>
+
+    <div id="resumeModal" class="resume-modal">
+        <div class="resume-modal-content glass-card">
+            <span class="close-modal" id="closeResumeBtn">&times;</span>
+            <h2 style="margin-bottom: 20px;">My Resume - <span class="purple-text">On Paper!</span></h2>
+            <div class="resume-iframe-container">
+                <iframe src="portfolio_assets/HamsasresumePdf.pdf" width="100%" height="100%"
+                    style="border: none;"></iframe>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+
+    <script src="3d_background.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

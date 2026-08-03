@@ -1,0 +1,25 @@
+{
+  "name": "full-stack-developer-portfolio",
+  "version": "1.0.0",
+  "description": "Full Stack Developer Personal Portfolio Website by Hamsa S",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "serve": "node dev-server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hamsa555/Full-Stack-Developer-Personal-Portfolio-Website.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hamsa555/Full-Stack-Developer-Personal-Portfolio-Website/issues"
+  },
+  "homepage": "https://github.com/hamsa555/Full-Stack-Developer-Personal-Portfolio-Website#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1",
+    "@vercel/speed-insights": "^2.0.0"
+  }
+}
