@@ -26,7 +26,7 @@ A modern, responsive, and interactive personal portfolio website showcasing my p
 - 💻 Skills Section
 - 🔗 Social Profiles
 - 📄 Resume Viewer
-- 📧 Contact Form with Resend Email API
+- 📧 Contact Form
 
 ---
 
